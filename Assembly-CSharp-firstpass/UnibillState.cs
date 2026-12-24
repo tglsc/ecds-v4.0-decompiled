@@ -1,0 +1,6 @@
+public enum UnibillState
+{
+	SUCCESS,
+	SUCCESS_WITH_ERRORS,
+	CRITICAL_ERROR
+}
